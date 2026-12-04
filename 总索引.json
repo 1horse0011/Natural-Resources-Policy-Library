@@ -7,8 +7,8 @@
     "b_downloaded_entries": 251,
     "b_unique_files": 251,
     "b_failed": 0,
-    "b_uploaded": 247,
-    "b_pending": 4,
+    "b_uploaded": 251,
+    "b_pending": 0,
     "b_by_folder": {
       "法律法规/01-法律": 13,
       "法律法规/02-行政法规": 17,
@@ -2381,10 +2381,11 @@
       "folder": "法律法规/03-部门规章",
       "title": "林业和草原行政案件类型规定",
       "date": "20240704",
-      "path": "林业和草原/法律法规/03-部门规章/林业和草原行政案件类型规定.docx",
-      "format": "docx",
-      "source": "待补源",
-      "status": "pending"
+      "path": "林业和草原/法律法规/03-部门规章/林业和草原行政案件类型规定（公众号图片版）.pdf",
+      "format": "pdf",
+      "source": "务林人公众号（图片版，39页完整）",
+      "status": "uploaded",
+      "size": 3281301
     },
     {
       "system": "B",
@@ -3374,8 +3375,9 @@
       "date": "20240229",
       "path": "林业和草原/法律法规/05-政策性文件/国家林业和草原局关于做好国家级自然公园规划工作的通知.docx",
       "format": "docx",
-      "source": "待补源",
-      "status": "pending"
+      "source": "用户提供官方PDF原件（林保发〔2024〕22号）",
+      "status": "uploaded",
+      "size": 38728
     },
     {
       "system": "B",
@@ -3451,8 +3453,9 @@
       "date": "20250512",
       "path": "林业和草原/法律法规/05-政策性文件/国家林业和草原局科技司关于规范林草领域标准制修订管理程序的通知.docx",
       "format": "docx",
-      "source": "待补源",
-      "status": "pending"
+      "source": "国家林草科技公众号（科技司官方）",
+      "status": "uploaded",
+      "size": 269417
     },
     {
       "system": "B",
@@ -3462,8 +3465,9 @@
       "date": "20250724",
       "path": "林业和草原/法律法规/05-政策性文件/国家林草局生态保护修复司关于印发《森林改培技术规程（试行）》的通知.docx",
       "format": "docx",
-      "source": "待补源",
-      "status": "pending"
+      "source": "林草科技动态公众号（文号按汇编采用林生函〔2025〕20号）",
+      "status": "uploaded",
+      "size": 37226
     },
     {
       "system": "B",
