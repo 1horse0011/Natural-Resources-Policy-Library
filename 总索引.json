@@ -7,8 +7,8 @@
     "b_downloaded_entries": 251,
     "b_unique_files": 251,
     "b_failed": 0,
-    "b_uploaded": 246,
-    "b_pending": 5,
+    "b_uploaded": 247,
+    "b_pending": 4,
     "b_by_folder": {
       "法律法规/01-法律": 13,
       "法律法规/02-行政法规": 17,
@@ -2011,8 +2011,9 @@
       "date": "20230814",
       "path": "林业和草原/法律法规/03-部门规章/国家公园监测工作管理办法（试行）.docx",
       "format": "docx",
-      "source": "待补源",
-      "status": "pending"
+      "source": "官方渠道补源",
+      "status": "uploaded",
+      "size": 42002
     },
     {
       "system": "B",
