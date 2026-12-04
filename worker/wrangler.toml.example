@@ -8,5 +8,5 @@ database_name = "natural-resources-downloads"
 database_id = "REPLACE_WITH_D1_DATABASE_ID"
 
 # Secrets must NOT be committed. Set them with Wrangler or Cloudflare Dashboard:
-# VISITOR_HASH_PEPPER = long random secret
+# VISITOR_SALT = long random secret
 # ADMIN_TOKEN = long random secret

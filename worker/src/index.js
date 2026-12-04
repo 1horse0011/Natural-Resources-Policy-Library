@@ -3,7 +3,8 @@ const WINDOW_MS = 24 * 60 * 60 * 1000;
 const LOG_RETENTION_MS = 30 * 24 * 60 * 60 * 1000;
 
 const ALLOWED_ORIGINS = [
-  'https://zhangyhrs.github.io'
+  'https://zhangyhrs.github.io',
+  'https://1horse0011.github.io'
 ];
 
 function corsHeaders(request) {
@@ -51,7 +52,9 @@ function validDownloadUrl(raw) {
     if (u.protocol !== 'https:') return false;
     if (!['raw.githubusercontent.com', 'github.com'].includes(u.hostname)) return false;
     const path = decodeURIComponent(u.pathname).toLowerCase();
-    return path.includes('zhangyhrs') && path.includes('natural-resources-standards-and-specifications');
+    const legacyRepo = path.includes('zhangyhrs') && path.includes('natural-resources-standards-and-specifications');
+    const currentRepo = path.includes('1horse0011') && path.includes('natural-resources-policy-library');
+    return legacyRepo || currentRepo;
   } catch {
     return false;
   }

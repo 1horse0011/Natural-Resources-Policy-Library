@@ -6,7 +6,9 @@ on:
     paths:
       - '标准规范/**'
       - '法律法规/**'
+      - '林业和草原/**'
       - '法律法规索引.md'
+      - '总索引.json'
       - 'scripts/build_inventory.py'
       - '.github/workflows/update-inventory.yml'
   workflow_dispatch:
